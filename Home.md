@@ -1,4 +1,4 @@
-Welcome to the wiki of the C3S Data Rescue Quality Control tools.
+# C3S Data Rescue Service - Quality Control tools
 
 This is a collection of tools that were developed to assist climate data rescuers in the quality control of digitized instrumental observations from weather stations.
 
