@@ -4,4 +4,4 @@ This function determines the coherence between different climatic variables:
 * Between daily snow cover (sc) and daily snow depth (sd) values
 * Between daily fresh snow (fs) and daily minimum temperature (Tn) values
 * Between daily snow depth (sd) and daily minimum temperature (Tn) values
-![](https://github.com/C3S-Data-Rescue-Lot1-WP3/C3S-QC/blob/master/data-raw/wiki/internal_consistency.png)
+![](https://github.com/c3s-data-rescue-service/dataresqc/blob/master/data-raw/wiki/internal_consistency.png)
