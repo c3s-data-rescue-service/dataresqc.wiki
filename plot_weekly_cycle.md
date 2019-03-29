@@ -2,7 +2,7 @@ This function applies a [binomial test](https://en.wikipedia.org/wiki/Binomial_t
 
 The function produces two types of plots. The first plot is referred to a single station and shows the frequency of wet days for each weekday. Frequencies that are significantly different from what expected in a random distribution are plotted in red:
 
-![Weekly cycle](https://github.com/C3S-Data-Rescue-Lot1-WP3/C3S-QC/blob/master/data-raw/wiki/weekly.png)
+![Weekly cycle](https://github.com/c3s-data-rescue-service/dataresqc/blob/master/data-raw/wiki/weekly.png)
 
 The second plot gives an overview for the whole dataset on an annual scale:
 
