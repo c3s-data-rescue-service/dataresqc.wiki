@@ -1,0 +1,3 @@
+This function determines if the difference between one value and the previous day value is too large. Works for daily maximum and minimum temperature, mean daily wind speed and snow cover, snow depth and fresh snow.
+![](https://github.com/c3s-data-rescue-service/dataresqc/blob/master/data-raw/wiki/temporal_coherence.png)
+*The thresholds can be modified by the user and are different for each climatic variable
