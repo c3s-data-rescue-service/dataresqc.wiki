@@ -2,7 +2,7 @@ This function takes pressure observations made with a mercury barometer (typical
 
 If the temperature of the barometer is provided, the function applies a temperature correction to take into account the expansion of the mercury.
 
-If latitude and altitude are provided, the function applies a gravity correction to take into account the reduction of the gravity acceleration with latitude and altitude.
+If latitude and altitude are provided, the function applies a gravity correction to take into account the changes of the gravity acceleration with latitude and altitude.
 
 For more details see:
 
