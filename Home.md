@@ -68,4 +68,4 @@ It is possible to apply all tests at once (function [qc](https://github.com/c3s-
 It is good practice to correct only the errors made by you when digitising the data, and **not** those made by the observer in the original source (those should be flagged). Some exceptions are allowed (for example, an obvious typo that would result in a physically impossible value), but they should be documented in the original digitisation format (e.g., spreadsheet). 
 
 ## References
-Brönnimann et al., 2018: A roadmap to climate data rescue services. *Geoscience Data Journal*, 5(1), 28-39.
+Brönnimann et al., 2018: A roadmap to climate data rescue services. *Geoscience Data Journal*, 5(1), 28-39. https://doi.org/10.1002/gdj3.56
