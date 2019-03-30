@@ -26,10 +26,10 @@ Year	Month	Day	Hour	Minute	Period	Value	Meta
 
 and this file produced by the function [climatic_outliers](climatic_outliers)
 
-``
+```
 Var	Year	Month	Day	Hour	Minute	Value	Test
 ta	1886	3	18	22	17	866.94	climatic_outliers
-``
+```
 
 the new SEF file will look like this:
 
