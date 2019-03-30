@@ -27,7 +27,7 @@ If you do not want to use the SEF, all functions can also read R data frames wit
 
 The tools in `dataresqc` are designed for sub-daily and daily observations of temperature, precipitation, pressure, wind, humidity, cloud cover, and snow. Some of the functions, however, can deal with pretty much any numeric climate variable. Monthly and annual data are currently not supported.
 
-The only strict requirement on the data format is that the variable names should follow the [C3S Data Rescue Guidelines for Metadata Inventories](https://data-rescue.copernicus-climate.eu/sites/default/files/2019-01/C3S_DC3S311a_Lot1.2.1_201812_Guidelines_for_inventory_metadata_v1.pdf). A list of accepted variable codes is given in [this table](https://github.com/C3S-Data-Rescue-Lot1-WP3/SEF/wiki/variable_names) or in the R variable *Variables* provided with `dataresqc`. On the other hand, any modern unit is accepted and will be converted automatically to metric units.
+The only strict requirement on the data format is that the variable names should follow the [C3S Data Rescue Guidelines for Metadata Inventories](https://data-rescue.copernicus-climate.eu/sites/default/files/2019-01/C3S_DC3S311a_Lot1.2.1_201812_Guidelines_for_inventory_metadata_v1.pdf). A list of accepted variable codes is given in [this table](https://github.com/C3S-Data-Rescue-Lot1-WP3/SEF/wiki/variable_names) or in the R variable *Variables* provided with `dataresqc`. On the other hand, any commonly-used modern unit is accepted and will be converted automatically to metric units.
 
 ### Output
 Most functions produce either a table of suspicious values or a plot (or both). The table of suspicious values is a text file that looks like this:
