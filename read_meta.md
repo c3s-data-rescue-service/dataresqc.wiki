@@ -1,0 +1,1 @@
+This function is the equivalent of [read_sef](read_sef) for metadata. It reads one or more fields from the header of a SEF file.
