@@ -14,7 +14,7 @@ Link	https://data-rescue.copernicus-climate.eu/lso/1086330
 Vbl	p
 Stat	point
 Units	hPa
-Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0
+Meta	PTC=T|PGC=T|Data policy=GNU GPL v3.0
 Year	Month	Day	Hour	Minute	Period	Value	Meta
 1886	3	18	12	17	0	1005.14	
 1886	3	18	22	17	0	866.94	
@@ -45,7 +45,7 @@ Link	https://data-rescue.copernicus-climate.eu/lso/1086330
 Vbl	p
 Stat	point
 Units	hPa
-Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=C3S-QC v0.1
+Meta	PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=dataresqc v0.1.0
 Year	Month	Day	Hour	Minute	Period	Value	Meta
 1886	3	18	12	17	0	1005.14	
 1886	3	18	22	17	0	866.94	qc=climatic_outliers
