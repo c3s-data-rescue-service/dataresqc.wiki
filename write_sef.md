@@ -18,12 +18,12 @@ Stat	point
 Units	hPa
 Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=dataresqc v0.1.0
 Year	Month	Day	Hour	Minute	Period	Value	Meta
-1886	3	18	12	17	0	1005.14	orig=758.2mm|atb=24.8C|orig.time=8am
-1886	3	18	22	17	0	866.94	orig=653.3mm|atb=25.6C|orig.time=6pm|qc=outlier
-1886	3	19	12	17	0	1006.28	orig=758.6mm|atb=21.5C|orig.time=8am
-1886	3	19	22	17	0	1005.43	orig=758.1mm|atb=22.9C|orig.time=6pm
-1886	3	20	12	17	0	1010.00	orig=761mm|atb=18.6C|orig.time=8am
-1886	3	20	22	17	0	1008.62	orig=760.5mm|atb=22.5C|orig.time=6pm
+1886	3	18	12	17	0	1005.14	orig=758.2mm|orig.time=8am
+1886	3	18	22	17	0	866.94	orig=653.3mm|orig.time=6pm|qc=climatic_outliers
+1886	3	19	12	17	0	1006.28	orig=758.6mm|orig.time=8am
+1886	3	19	22	17	0	1005.43	orig=758.1mm|orig.time=6pm
+1886	3	20	12	17	0	1010.00	orig=761mm|orig.time=8am
+1886	3	20	22	17	0	1008.62	orig=760.5mm|orig.time=6pm
 ```
 
 However, the quality controls tools currently require only SEF version, station ID, latitude, variable code, statistic, and units to be specified in the header (the other fields can be left blank). Moreover, the `Meta` column can also be left empty. The current version of the package supports only SEF v0.2.0.
