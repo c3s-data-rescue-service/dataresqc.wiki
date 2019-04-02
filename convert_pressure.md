@@ -1,4 +1,4 @@
-This function takes pressure observations made with a mercury barometer (typically in mm or inches) and converts them into hPa.
+This function takes pressure observations made with a [mercury barometer](https://en.wikipedia.org/wiki/Barometer#Mercury_barometers) (typically in mm or inches) and converts them into hPa.
 
 If the temperature of the barometer is provided, the function applies a temperature correction to take into account the expansion of the mercury.
 
