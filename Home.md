@@ -8,15 +8,15 @@ The tools are organized in a R package (`dataresqc`). Therefore, the free softwa
 ### Install the package
 The easiest way to install `dataresqc` is by using the library `devtools`. After opening R, execute
 
-    > devtools::install_github("c3s-data-rescue-service/dataresqc")
+    devtools::install_github("c3s-data-rescue-service/dataresqc")
 
 If you do not have `devtools`, install it with
 
-    > install.packages("devtools")
+    install.packages("devtools")
 
 After the installation is complete, you can load `dataresqc` with:
 
-    > library(dataresqc)
+    library(dataresqc)
 
 At this point, several useful functions will be available to you to analyze and flag your data. In this wiki you will find one page for each function (see panel on the right). Moreover, each function has a built-in documentation that you can call from the R command line by writing `?` followed by the name of the function. You can also [download](https://github.com/c3s-data-rescue-service/dataresqc/raw/master/data-raw/dataresqc.pdf) all the documentation as a pdf.
 
