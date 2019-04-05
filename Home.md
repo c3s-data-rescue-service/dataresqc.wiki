@@ -18,7 +18,7 @@ After the installation is complete, you can load `dataresqc` with:
 
     library(dataresqc)
 
-At this point, several useful functions will be available to you to analyze and flag your data. In this wiki you will find one page for each function (see panel on the right). Moreover, each function has a built-in documentation that you can call from the R command line by writing `?` followed by the name of the function. You can also [download](https://github.com/c3s-data-rescue-service/dataresqc/raw/master/data-raw/dataresqc.pdf) all the documentation as a pdf. There is also a [tutorial](https://c3s-data-rescue-service.github.io/dataresqc/) on how to use the package.
+At this point, several useful functions will be available to you to analyze and flag your data. In this wiki you will find one page for each function (see panel on the right). Moreover, each function has a built-in documentation that you can call from the R command line by writing `?` followed by the name of the function. You can also [download](https://github.com/c3s-data-rescue-service/dataresqc/raw/master/docs/dataresqc.pdf) all the documentation as a pdf. There is also a [tutorial](https://c3s-data-rescue-service.github.io/dataresqc/) on how to use the package.
 
 A couple of functions will require an additional package: `ggplot2`. You can install it with:
 
