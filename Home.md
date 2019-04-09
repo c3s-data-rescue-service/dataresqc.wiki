@@ -3,7 +3,7 @@
 This is a collection of tools that were developed to assist climate data rescuers in the quality control of digitized instrumental observations from weather stations.
 
 ## Getting started
-The tools are organized in a R package (`dataresqc`). Therefore, the free software R (>= 3.1.2) is required. You can download R [here](https://www.r-project.org/).
+The tools are organized in a R package (`dataresqc`). Therefore, the free software R (>= 3.2) is required. You can download R [here](https://www.r-project.org/).
 
 ### Install the package
 The easiest way to install `dataresqc` is by using the library `devtools`. After opening R, execute
