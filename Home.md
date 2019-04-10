@@ -54,6 +54,9 @@ Each row represents a suspicious observation and the last column indicates which
 function [write_flags](https://github.com/c3s-data-rescue-service/dataresqc/wiki/write_flags). Before doing that, false alarms should be removed manually from the table.
 
 ### Typical workflow
+
+![Workflow](https://github.com/c3s-data-rescue-service/dataresqc/blob/master/data-raw/wiki/workflow.jpg)
+
 Climate data are often typed into a spreadsheet that closely resembles the structure of the source (e.g., a weather log-book). Since the data structure is different for each source, it is usually not possible to work with large amounts of data until they are converted into a common machine-readable format (such as the SEF). 
 
 After formatting, the next step is the quality control. The main goal is to detect and correct typos and similar errors made during the digitisation process (including errors in the formatting), and to flag the remaining suspicious values. The workflow should be the following:
