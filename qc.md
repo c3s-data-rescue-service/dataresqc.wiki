@@ -15,3 +15,5 @@ This is a wrapper that executes sequentially the following functions:
 
 The input can consist of multiple stations with multiple variables. The functions that are actually executed depend on the input data (e.g., sub-daily functions will not be applied if only daily data are given) and are printed to the screen during the execution.
 
+The functions are run with default parameters. It is not possible to change the parameters when using the function ``qc``. Moreover, no plots are produced.
+
