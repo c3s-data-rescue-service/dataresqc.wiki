@@ -2,6 +2,8 @@ This function returns those observations whose difference from the previous or n
 
 ![WMO limits for temporal consistency](https://github.com/c3s-data-rescue-service/dataresqc/raw/master/data-raw/wiki/wmo_time.jpg)
 
+![Interpolated limits for temporal consistency](https://github.com/c3s-data-rescue-service/dataresqc/raw/master/data-raw/wiki/wmo_time2.jpg)
+
 This test can be applied to sub-daily series of air temperature, dew point temperature, and pressure.
 
 ### Reference
