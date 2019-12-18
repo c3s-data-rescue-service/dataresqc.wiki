@@ -5,7 +5,7 @@ This function makes the creation of SEF files easier and reduces the chances of 
 SEF files look like this:
 
 ```
-SEF	0.2.0
+SEF	1.0.0
 ID	Rosario_Santa_Fe
 Name	Rosario de Santa Fe
 Lat	-32.945
@@ -16,7 +16,7 @@ Link	https://data-rescue.copernicus-climate.eu/lso/1086330
 Vbl	p
 Stat	point
 Units	hPa
-Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=dataresqc v0.1.0
+Meta	Alias=Rosario|PTC=T|PGC=T|Data policy=GNU GPL v3.0|QC software=dataresqc v1.0.0
 Year	Month	Day	Hour	Minute	Period	Value	Meta
 1886	3	18	12	17	0	1005.14	orig=758.2mm|orig.time=8am
 1886	3	18	22	17	0	866.94	orig=653.3mm|orig.time=6pm|qc=climatic_outliers
@@ -26,6 +26,6 @@ Year	Month	Day	Hour	Minute	Period	Value	Meta
 1886	3	20	22	17	0	1008.62	orig=760.5mm|orig.time=6pm
 ```
 
-However, the quality controls tools currently require only SEF version, station ID, latitude, variable code, statistic, and units to be specified in the header (the other fields can be left blank). Moreover, the `Meta` column can also be left empty. The current version of the package supports only SEF v0.2.0.
+However, the quality controls tools currently require only SEF version, station ID, latitude, variable code, statistic, and units to be specified in the header (the other fields can be left blank). Moreover, the `Meta` column can also be left empty. The current version of the package supports SEF v0.2.0 and v1.0.0.
 
 SEF files can be opened in a spreadsheet (Excel and similar) with a simple double-click. For very simple data, it is in principle possible to fill them in manually (for instance, by copying data from a digitisation template).
