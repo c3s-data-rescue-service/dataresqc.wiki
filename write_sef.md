@@ -1,4 +1,4 @@
-The [Station Exchange Format](https://github.com/c3s-data-rescue-service/dataresqc/wiki) (SEF) is a newly defined format that facilitates exchange and use of rescued data and metadata. The use of the tools in this package is much easier when the data is read from SEF files.
+The [Station Exchange Format](https://github.com/C3S-Data-Rescue-Lot1-WP3/SEF/wiki) (SEF) is a newly defined format that facilitates exchange and use of rescued data and metadata. The use of the tools in this package is much easier when the data is read from SEF files.
 
 This function makes the creation of SEF files easier and reduces the chances of mistakes. However, it can only read an R data frame, which means that most of the conversion coding is still responsibility of the data rescuers (this job can range from trivial to very complex depending on the native data format).
 
