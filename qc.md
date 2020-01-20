@@ -12,6 +12,7 @@ This is a wrapper that executes sequentially the following functions:
 * [wmo_time_consistency](wmo_time_consistency)
 * [impossible_values](impossible_values)
 * [wmo_gross_errors](wmo_gross_errors)
+* [duplicate_columns](duplicate_columns)
 
 The input can consist of multiple stations with multiple variables. Which functions are actually executed depends on the input data (e.g., sub-daily functions will not be applied if only daily data are given); they are printed to the screen during the execution.
 
