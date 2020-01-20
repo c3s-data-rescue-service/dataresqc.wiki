@@ -68,13 +68,41 @@ After formatting, the next step is the quality control. The main goal is to dete
 5. Repeat the previous 4 points until no suspicious values are related to the digitisation process.
 6. Remove false alarms from the output of the quality tests, or add new lines for suspicious values that
 were not detected by the tests (use a meaningful name in the Test column to explain the issue, such as 'spatially inconsistent'; use the name of a plotting function if that function allowed you to detect the problem)
-7. Add the flags to the formatted data (if SEF, use [write_flags](https://github.com/c3s-data-rescue-service/dataresqc/wiki/write_flags)).
+7. Add the flags to the formatted data (if SEF, use [write_flags](write_flags)).
 
 It is possible to apply all tests at once (function [qc](https://github.com/c3s-data-rescue-service/dataresqc/wiki/qc)), but this gives less flexibility on thresholds (which might need adjustments depending on the climatic zone).
 
 It is good practice to correct only the errors made by you when digitising the data, and **not** those made by the observer in the original source (those should be only flagged). Some exceptions are allowed (for example, an obvious typo that would result in a physically impossible value), but they should be documented in the original digitisation format (e.g., spreadsheet). 
 
 Most importantly: **never delete any data**, no matter how bad you think they are. Somebody else might not share your same opinion and find them useful in ways you did not imagine. If you delete them, they are likely lost forever.
+
+## List of available functions
+
+* [check_sef](check_sef)
+* [climatic_outliers](climatic_outliers)
+* [climexp_to_sef](climexp_to_sef)
+* [convert_pressure](convert_pressure)
+* [daily_out_of_range](daily_out_of_range)
+* [daily_repetition](daily_repetition)
+* [duplicate_columns](duplicate_columns)
+* [duplicate_dates](duplicate_dates)
+* [duplicate_times](duplicate_times)
+* [impossible_values](impossible_values)
+* [internal_consistency](internal_consistency)
+* [plot_daily](plot_daily)
+* [plot_decimals](plot_decimals)
+* [plot_subdaily](plot_subdaily)
+* [plot_weekly_cycle](plot_weekly_cycle)
+* [qc](qc)
+* [read_meta](read_meta)
+* [read_sef](read_sef)
+* [subdaily_out_of_range](subdaily_out_of_range)
+* [subdaily_repetition](subdaily_repetition)
+* [temporal_coherence](temporal_coherence)
+* [wmo_gross_errors](wmo_gross_errors)
+* [wmo_time_consistency](wmo_time_consistency)
+* [write_flags](write_flags)
+* [write_sef](write_sef)
 
 ## References
 Brönnimann et al., 2018: A roadmap to climate data rescue services. *Geoscience Data Journal*, 5(1), 28-39. https://doi.org/10.1002/gdj3.56
