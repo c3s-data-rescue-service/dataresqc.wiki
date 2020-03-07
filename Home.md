@@ -6,13 +6,9 @@ This is a collection of tools that were developed to assist climate data rescuer
 The tools are organized in a R package (`dataresqc`). Therefore, the free software R (>= 3.2) is required. You can download R [here](https://www.r-project.org/).
 
 ### Install the package
-The easiest way to install `dataresqc` is by using the library `devtools`. After opening R, execute
+`dataresqc` can be installed from the R command line with
 
-    devtools::install_github("c3s-data-rescue-service/dataresqc")
-
-If you do not have `devtools`, install it with
-
-    install.packages("devtools")
+    install.packages("dataresqc")
 
 After the installation is complete, you can load `dataresqc` with:
 
